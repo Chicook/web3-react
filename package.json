@@ -8,9 +8,9 @@
     "clean": "lerna clean --yes",
     "lint": "yarn run eslint --ext .ts,.tsx .",
     "test": "jest",
-    "build": "lerna run build",
+    "build": "node init && lerna run build",
     "prestart": "yarn build",
-    "start": "lerna run start --parallel",
+    "start": "node init && lerna run start --parallel",
     "prepack": "yarn build"
   },
   "workspaces": [

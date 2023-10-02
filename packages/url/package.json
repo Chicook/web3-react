@@ -19,8 +19,8 @@
   "exports": "./dist/index.js",
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsc",
-    "start": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && tsc --watch"
   },
   "dependencies": {
     "@ethersproject/providers": "^5",

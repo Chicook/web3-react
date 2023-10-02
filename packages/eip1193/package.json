@@ -20,8 +20,8 @@
   "exports": "./dist/index.js",
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsc",
-    "start": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && tsc --watch"
   },
   "dependencies": {
     "@web3-react/types": "^8.2.2",

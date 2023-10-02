@@ -20,12 +20,12 @@
   "exports": "./dist/index.js",
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsc",
-    "start": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && tsc --watch"
   },
   "dependencies": {
-    "@walletconnect/ethereum-provider": "^2.9.2",
-    "@walletconnect/modal": "^2.6.1",
+    "@walletconnect/ethereum-provider": "^2.10.1",
+    "@walletconnect/modal": "^2.6.2",
     "@web3-react/types": "^8.2.2",
     "eventemitter3": "^4.0.7"
   },

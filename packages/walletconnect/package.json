@@ -20,8 +20,8 @@
   "exports": "./dist/index.js",
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsc",
-    "start": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && tsc --watch"
   },
   "dependencies": {
     "@walletconnect/ethereum-provider": "^1.7.8",
